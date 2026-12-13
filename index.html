@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="일상에 작은 여유를 더하는 바람상점">
+  <title>바람상점 | 일상에 작은 여유를</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">가볍게, 오래도록 함께하는 일상의 물건들 <span>✳</span></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="바람상점 홈">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>바람상점<small>BARAM STORE</small></span>
+      </a>
+      <nav class="header-nav" aria-label="메인 메뉴">
+        <a href="#products">상품 둘러보기</a>
+        <a href="#about">상점 이야기</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4 4"></path></svg>
+          <span class="sr-only">상품 이름 검색</span>
+          <input id="search" type="search" placeholder="어떤 물건을 찾으세요?" autocomplete="off">
+        </label>
+        <a class="cart-link" href="#cart" aria-label="장바구니로 이동">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8Z"></path><path d="M9 9V7a3 3 0 0 1 6 0v2"></path></svg>
+          <span class="cart-link-text">장바구니</span>
+          <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A LITTLE JOY IN EVERYDAY</p>
+        <h1>바람이 머무는 곳,<br><em>마음이 쉬어가는 곳.</em></h1>
+        <p class="hero-description">특별하지 않은 하루도 소중하니까.<br>일상에 편안함을 더하는 물건들을 모았습니다.</p>
+        <a class="primary-link" href="#products">우리의 물건들 만나보기 <span aria-hidden="true">↗</span></a>
+        <div class="hero-note"><span class="note-icon">✳</span><span>작은 취향이 모여<br><strong>나다운 일상이 됩니다.</strong></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="images/ecobag.png" alt="따뜻한 베이지색 배경 위에 놓인 에코백">
+          <div class="image-label"><span>EVERYDAY OBJECTS</span><strong>일상을 담는<br>작은 여유</strong><span>01 — 03</span></div>
+        </div>
+        <div class="hero-stamp" aria-hidden="true"><span>GOOD THINGS<br>FOR YOUR DAY</span><b>✳</b></div>
+        <div class="hero-caption"><span>THE SIMPLE THINGS</span><span>바람상점의 작은 제안 &nbsp; ↗</span></div>
+      </div>
+    </section>
+
+    <div class="values-strip" aria-label="바람상점의 가치">
+      <span>MADE FOR EVERYDAY</span><i>✳</i><span>천천히, 오래도록</span><i>✳</i><span>THOUGHTFULLY CHOSEN</span><i>✳</i><span>일상 속 작은 쉼표</span>
+    </div>
+
+    <section class="shop-section" id="products">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> OUR LITTLE COLLECTION</p>
+          <h2>일상에 스며드는 물건들<span>.</span></h2>
+          <p>매일의 곁에 두고 싶은, 바람상점의 소박한 취향을 만나보세요.</p>
+        </div>
+        <div class="collection-index">CURATED WITH CARE <span>✳</span> 01 — 03</div>
+      </div>
+
+      <div class="shop-layout">
+        <div class="products-area">
+          <div class="products-topline"><span>ALL ITEMS <b id="product-count">03</b></span><span>바람상점의 선택</span></div>
+          <div class="product-grid" id="product-grid"></div>
+          <p class="empty-search" id="empty-search" hidden>검색 결과가 없습니다. 다른 상품 이름을 검색해 보세요.</p>
+        </div>
+
+        <aside class="cart" id="cart" aria-labelledby="cart-heading">
+          <div class="cart-heading"><div><p class="eyebrow">YOUR LITTLE PICKS</p><h2 id="cart-heading">장바구니 <span>✳</span></h2></div><span class="cart-heading-icon" aria-hidden="true">↗</span></div>
+          <p class="cart-intro">마음에 드는 물건을 담아보세요.</p>
+          <div id="cart-items" class="cart-items"></div>
+          <div class="cart-total"><span>총 상품금액</span><strong id="cart-total">0원</strong></div>
+          <p class="cart-disclaimer">본 사이트는 교육용으로, 실제 결제가 이루어지지 않습니다.</p>
+          <p id="storage-message" class="storage-message" role="status" hidden></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><a class="footer-brand" href="#"><span>✳</span> 바람상점</a><p>당신의 일상에 기분 좋은 바람이 불어오길.</p></div>
+    <div class="footer-right"><span>MADE FOR YOUR EVERYDAY</span><p>© BARAM STORE. ALL RIGHTS RESERVED.</p></div>
+  </footer>
+</body>
+</html>
